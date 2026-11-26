@@ -24,6 +24,12 @@ preferred-citation:
   title: "Fractional-Order Sliding-Mode Control of a Rail-Mounted Redundant SCARA Under Actuator Degradation and Elbow Locking: Truncated-Memory Analysis and a Reproducible Simulation Benchmark"
   journal: "Fractal and Fractional"
   year: 2026
+  month: 10
+  volume: 10
+  issue: 11
+  start: 748
+  doi: 10.3390/fractalfract10110748
+  url: "https://www.mdpi.com/2504-3110/10/11/748"
   authors:
     - family-names: Urrea
       given-names: Claudio
