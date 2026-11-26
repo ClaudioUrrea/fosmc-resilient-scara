@@ -4,7 +4,7 @@
 
 Code, raw results and RoboDK kinematic twin for the article
 
-> C. Urrea, *Fractional-Order Sliding-Mode Control of a Rail-Mounted Redundant SCARA Under Actuator Degradation and Elbow Locking: Truncated-Memory Analysis and a Reproducible Simulation Benchmark*, *Fractal and Fractional* (MDPI), 2026 (under revision).
+> C. Urrea, *Fractional-Order Sliding-Mode Control of a Rail-Mounted Redundant SCARA Under Actuator Degradation and Elbow Locking: Truncated-Memory Analysis and a Reproducible Simulation Benchmark*, *Fractal and Fractional* **2026**, *10*(11), 748. https://doi.org/10.3390/fractalfract10110748
 
 The benchmark is a kinematically redundant rail-mounted SCARA robot (P-R-R, ABB IRB 910SC-3/0.65 arm lengths, 400 mm + 250 mm, on a 2-m linear rail) that follows a dispensing contour while an actuator loses 50 % of its effectiveness and the elbow joint locks (scenarios S1 no fault, S2 loss of effectiveness, S3 = S2 + elbow lock). Sliding-mode controllers with integer (ISMC) and fractional (FOSMC, short-memory Grünwald-Letnikov, exact truncated kernel) integral action are compared with a computed-torque PID under a common control-activity budget, with a fair-tuning protocol (tuning seeds 0-3, evaluation seeds 100-199), fault-aware redundancy resolution and momentum-observer fault detection and isolation.
 
@@ -119,7 +119,13 @@ python robodk_scene.py --csv results\traj_S3_FOSMC.csv --snap figures --zoom 2.0
 
 If you use this code or data, please cite the article and the archived release (see `CITATION.cff`):
 
-> Urrea, C. Fractional-Order Sliding-Mode Control of a Rail-Mounted Redundant SCARA: Code, Raw Results and RoboDK Kinematic Twin (Release v1.1.1) [Dataset]; Figshare, 2026. https://doi.org/10.6084/m9.figshare.33987061
+Article:
+
+> Urrea, C. Fractional-Order Sliding-Mode Control of a Rail-Mounted Redundant SCARA Under Actuator Degradation and Elbow Locking: Truncated-Memory Analysis and a Reproducible Simulation Benchmark. *Fractal Fract.* **2026**, *10*, 748. https://doi.org/10.3390/fractalfract10110748
+
+Code and data (archived release):
+
+> Urrea, C. Fractional-Order Sliding-Mode Control of a Rail-Mounted Redundant SCARA: Code, Raw Results and RoboDK Kinematic Twin (Release v1.2.0) [Dataset]; Figshare, 2026. https://doi.org/10.6084/m9.figshare.33987061
 
 ## License
 
